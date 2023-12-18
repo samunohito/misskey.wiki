@@ -1,7 +1,19 @@
-# Misskey Fanout Timeline Technologyについて
+## Misskey Fanout Timeline Technologyについて
 
-## Misskey Fanout Timeline Technologyとは
+[みすてむず いず みすきーしすてむず (2) Advent Calendar 2023](https://adventar.org/calendars/8601) 22日目の記事です。  
+記事を書ける場所を持っていなかったのでここに書きます…
 
-## PULL型TL / PUSH型TL
+※このアドカレはMisskeyサーバのひとつである[みすてむず](https://misskey.systems/)にアカウントがある人たちが記事を書いています。
 
-## シーケンス
+### Misskey Fanout Timeline Technologyとは
+
+Misskey Fanout Timeline Technology（以降、FTTと表記）とは、一言で言ってしまうとMisskeyのバックエンドアプリにかかる負荷を軽減するための仕組みです。
+バックエンドアプリ側には負荷がかかる処理が随所に存在していますが、そのうちのタイムライン機能に着目したものです。
+
+Misskeyにはタイムラインが複数あります。連合しているサーバから送られてくる投稿が流れるグローバルタイムライン（GTL）、サーバに閉じたグローバルスコープとして扱われるローカルタイムライン（LTL）、各ユーザがフォローしているユーザの投稿が流れてくるホームタイムライン（HTL）、LTLとHTLの特徴を併せ持つソーシャルタイムライン（STL）、各ユーザが独自に作成できる簡易タイムラインであるチャンネルなどなど、様々な種類のタイムラインが存在しています。
+
+タイムライン機能の負荷を抑えるために`v2023.10.0`から採用されました。
+
+### PULL型TL / PUSH型TL
+
+### シーケンス
