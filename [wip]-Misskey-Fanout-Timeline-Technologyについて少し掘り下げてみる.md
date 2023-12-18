@@ -1,5 +1,7 @@
 ## Misskey Fanout Timeline Technologyについて
 
+※書き途中です
+
 [みすてむず いず みすきーしすてむず (2) Advent Calendar 2023](https://adventar.org/calendars/8601) 22日目の記事です。  
 記事を書ける場所を持っていなかったのでここに書きます…
 
